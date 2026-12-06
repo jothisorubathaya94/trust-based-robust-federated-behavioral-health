@@ -1,0 +1,145 @@
+attack,calibration,mode,seed,accuracy
+none,clean,"scoring only (TAFA, anchor not used for client training)",11000,0.8403846153846154
+none,clean,"scoring only (TAFA, anchor not used for client training)",11001,0.8346153846153846
+none,clean,"scoring only (TAFA, anchor not used for client training)",11002,0.7673076923076924
+none,clean,"scoring only (TAFA, anchor not used for client training)",11003,0.8307692307692308
+none,clean,"scoring only (TAFA, anchor not used for client training)",11004,0.7326923076923076
+none,clean,"scoring only (TAFA, anchor not used for client training)",11005,0.8115384615384615
+none,clean,"training only (FedAvg, anchor added to client data)",11000,0.8403846153846154
+none,clean,"training only (FedAvg, anchor added to client data)",11001,0.8134615384615385
+none,clean,"training only (FedAvg, anchor added to client data)",11002,0.8038461538461539
+none,clean,"training only (FedAvg, anchor added to client data)",11003,0.7961538461538461
+none,clean,"training only (FedAvg, anchor added to client data)",11004,0.8038461538461539
+none,clean,"training only (FedAvg, anchor added to client data)",11005,0.7807692307692308
+none,clean,"scoring + training (TAFA, current design)",11000,0.8403846153846154
+none,clean,"scoring + training (TAFA, current design)",11001,0.8173076923076923
+none,clean,"scoring + training (TAFA, current design)",11002,0.8096153846153846
+none,clean,"scoring + training (TAFA, current design)",11003,0.7903846153846154
+none,clean,"scoring + training (TAFA, current design)",11004,0.7865384615384615
+none,clean,"scoring + training (TAFA, current design)",11005,0.7846153846153846
+none,clean,"neither (FedAvg, no anchor use)",11000,0.8384615384615385
+none,clean,"neither (FedAvg, no anchor use)",11001,0.7788461538461539
+none,clean,"neither (FedAvg, no anchor use)",11002,0.7557692307692307
+none,clean,"neither (FedAvg, no anchor use)",11003,0.8384615384615385
+none,clean,"neither (FedAvg, no anchor use)",11004,0.7057692307692308
+none,clean,"neither (FedAvg, no anchor use)",11005,0.8115384615384615
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11000,0.8307692307692308
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11001,0.8057692307692308
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11002,0.7730769230769231
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11003,0.8307692307692308
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11004,0.7442307692307693
+none,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11005,0.8134615384615385
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11000,0.7557692307692307
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11001,0.7846153846153846
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11002,0.7134615384615385
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11003,0.6942307692307692
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11004,0.7576923076923077
+none,30% label corruption,"training only (FedAvg, anchor added to client data)",11005,0.7730769230769231
+none,30% label corruption,"scoring + training (TAFA, current design)",11000,0.7365384615384616
+none,30% label corruption,"scoring + training (TAFA, current design)",11001,0.7115384615384616
+none,30% label corruption,"scoring + training (TAFA, current design)",11002,0.6596153846153846
+none,30% label corruption,"scoring + training (TAFA, current design)",11003,0.7326923076923076
+none,30% label corruption,"scoring + training (TAFA, current design)",11004,0.7346153846153847
+none,30% label corruption,"scoring + training (TAFA, current design)",11005,0.7403846153846154
+none,30% label corruption,"neither (FedAvg, no anchor use)",11000,0.8384615384615385
+none,30% label corruption,"neither (FedAvg, no anchor use)",11001,0.7788461538461539
+none,30% label corruption,"neither (FedAvg, no anchor use)",11002,0.7557692307692307
+none,30% label corruption,"neither (FedAvg, no anchor use)",11003,0.8384615384615385
+none,30% label corruption,"neither (FedAvg, no anchor use)",11004,0.7057692307692308
+none,30% label corruption,"neither (FedAvg, no anchor use)",11005,0.8115384615384615
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11000,0.8480769230769231
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11001,0.8403846153846154
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11002,0.7673076923076924
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11003,0.8384615384615385
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11004,0.7403846153846154
+none,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11005,0.8192307692307692
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11000,0.8346153846153846
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11001,0.8288461538461539
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11002,0.8153846153846154
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11003,0.7903846153846154
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11004,0.8115384615384615
+none,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11005,0.7961538461538461
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11000,0.8269230769230769
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11001,0.8288461538461539
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11002,0.8134615384615385
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11003,0.8
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11004,0.8134615384615385
+none,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11005,0.7788461538461539
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11000,0.8384615384615385
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11001,0.7788461538461539
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11002,0.7557692307692307
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11003,0.8384615384615385
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11004,0.7057692307692308
+none,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11005,0.8115384615384615
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11000,0.8134615384615385
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11001,0.8480769230769231
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11002,0.7711538461538462
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11003,0.7519230769230769
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11004,0.7211538461538461
+sign_flip,clean,"scoring only (TAFA, anchor not used for client training)",11005,0.7980769230769231
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11000,0.8403846153846154
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11001,0.7596153846153846
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11002,0.55
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11003,0.0423076923076923
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11004,0.1019230769230769
+sign_flip,clean,"training only (FedAvg, anchor added to client data)",11005,0.7019230769230769
+sign_flip,clean,"scoring + training (TAFA, current design)",11000,0.8288461538461539
+sign_flip,clean,"scoring + training (TAFA, current design)",11001,0.8153846153846154
+sign_flip,clean,"scoring + training (TAFA, current design)",11002,0.8076923076923077
+sign_flip,clean,"scoring + training (TAFA, current design)",11003,0.7903846153846154
+sign_flip,clean,"scoring + training (TAFA, current design)",11004,0.775
+sign_flip,clean,"scoring + training (TAFA, current design)",11005,0.7846153846153846
+sign_flip,clean,"neither (FedAvg, no anchor use)",11000,0.8115384615384615
+sign_flip,clean,"neither (FedAvg, no anchor use)",11001,0.7769230769230769
+sign_flip,clean,"neither (FedAvg, no anchor use)",11002,0.7076923076923077
+sign_flip,clean,"neither (FedAvg, no anchor use)",11003,0.1692307692307692
+sign_flip,clean,"neither (FedAvg, no anchor use)",11004,0.55
+sign_flip,clean,"neither (FedAvg, no anchor use)",11005,0.6557692307692308
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11000,0.8192307692307692
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11001,0.8307692307692308
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11002,0.7788461538461539
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11003,0.7519230769230769
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11004,0.7192307692307692
+sign_flip,30% label corruption,"scoring only (TAFA, anchor not used for client training)",11005,0.7923076923076923
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11000,0.8307692307692308
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11001,0.7711538461538462
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11002,0.55
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11003,0.0384615384615384
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11004,0.55
+sign_flip,30% label corruption,"training only (FedAvg, anchor added to client data)",11005,0.7365384615384616
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11000,0.8057692307692308
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11001,0.7634615384615384
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11002,0.6730769230769231
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11003,0.676923076923077
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11004,0.7307692307692307
+sign_flip,30% label corruption,"scoring + training (TAFA, current design)",11005,0.7269230769230769
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11000,0.8115384615384615
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11001,0.7769230769230769
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11002,0.7076923076923077
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11003,0.1692307692307692
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11004,0.55
+sign_flip,30% label corruption,"neither (FedAvg, no anchor use)",11005,0.6557692307692308
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11000,0.8307692307692308
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11001,0.8346153846153846
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11002,0.7596153846153846
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11003,0.7288461538461538
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11004,0.7288461538461538
+sign_flip,feature shift +0.5 SD,"scoring only (TAFA, anchor not used for client training)",11005,0.801923076923077
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11000,0.7961538461538461
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11001,0.7288461538461538
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11002,0.55
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11003,0.0403846153846153
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11004,0.1019230769230769
+sign_flip,feature shift +0.5 SD,"training only (FedAvg, anchor added to client data)",11005,0.5057692307692307
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11000,0.8365384615384616
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11001,0.8173076923076923
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11002,0.7807692307692308
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11003,0.7711538461538462
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11004,0.7634615384615384
+sign_flip,feature shift +0.5 SD,"scoring + training (TAFA, current design)",11005,0.7692307692307693
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11000,0.8115384615384615
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11001,0.7769230769230769
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11002,0.7076923076923077
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11003,0.1692307692307692
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11004,0.55
+sign_flip,feature shift +0.5 SD,"neither (FedAvg, no anchor use)",11005,0.6557692307692308

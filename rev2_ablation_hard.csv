@@ -1,0 +1,169 @@
+attack,frac,variant,seed,accuracy
+sign_flip_int,0.2,Full TAFA,11000,0.8346153846153846
+sign_flip_int,0.2,Full TAFA,11001,0.825
+sign_flip_int,0.2,Full TAFA,11002,0.8134615384615385
+sign_flip_int,0.2,Full TAFA,11003,0.7903846153846154
+sign_flip_int,0.2,Full TAFA,11004,0.8
+sign_flip_int,0.2,Full TAFA,11005,0.7903846153846154
+sign_flip_int,0.2,Full TAFA,11006,0.8038461538461539
+sign_flip_int,0.2,Full TAFA,11007,0.8288461538461539
+sign_flip_int,0.2,No clipping,11000,0.8096153846153846
+sign_flip_int,0.2,No clipping,11001,0.8153846153846154
+sign_flip_int,0.2,No clipping,11002,0.825
+sign_flip_int,0.2,No clipping,11003,0.801923076923077
+sign_flip_int,0.2,No clipping,11004,0.7865384615384615
+sign_flip_int,0.2,No clipping,11005,0.7961538461538461
+sign_flip_int,0.2,No clipping,11006,0.8134615384615385
+sign_flip_int,0.2,No clipping,11007,0.8269230769230769
+sign_flip_int,0.2,Clipping only,11000,0.823076923076923
+sign_flip_int,0.2,Clipping only,11001,0.8115384615384615
+sign_flip_int,0.2,Clipping only,11002,0.8192307692307692
+sign_flip_int,0.2,Clipping only,11003,0.8038461538461539
+sign_flip_int,0.2,Clipping only,11004,0.7807692307692308
+sign_flip_int,0.2,Clipping only,11005,0.7961538461538461
+sign_flip_int,0.2,Clipping only,11006,0.8096153846153846
+sign_flip_int,0.2,Clipping only,11007,0.8384615384615385
+sign_flip_int,0.2,Cosine + clip,11000,0.8423076923076923
+sign_flip_int,0.2,Cosine + clip,11001,0.825
+sign_flip_int,0.2,Cosine + clip,11002,0.8192307692307692
+sign_flip_int,0.2,Cosine + clip,11003,0.8038461538461539
+sign_flip_int,0.2,Cosine + clip,11004,0.8
+sign_flip_int,0.2,Cosine + clip,11005,0.7961538461538461
+sign_flip_int,0.2,Cosine + clip,11006,0.8153846153846154
+sign_flip_int,0.2,Cosine + clip,11007,0.8269230769230769
+sign_flip_int,0.2,Distance + clip,11000,0.8115384615384615
+sign_flip_int,0.2,Distance + clip,11001,0.8115384615384615
+sign_flip_int,0.2,Distance + clip,11002,0.8096153846153846
+sign_flip_int,0.2,Distance + clip,11003,0.801923076923077
+sign_flip_int,0.2,Distance + clip,11004,0.7980769230769231
+sign_flip_int,0.2,Distance + clip,11005,0.7865384615384615
+sign_flip_int,0.2,Distance + clip,11006,0.8038461538461539
+sign_flip_int,0.2,Distance + clip,11007,0.823076923076923
+sign_flip_int,0.2,History + clip,11000,0.8115384615384615
+sign_flip_int,0.2,History + clip,11001,0.8211538461538461
+sign_flip_int,0.2,History + clip,11002,0.8269230769230769
+sign_flip_int,0.2,History + clip,11003,0.7923076923076923
+sign_flip_int,0.2,History + clip,11004,0.7807692307692308
+sign_flip_int,0.2,History + clip,11005,0.801923076923077
+sign_flip_int,0.2,History + clip,11006,0.8096153846153846
+sign_flip_int,0.2,History + clip,11007,0.8307692307692308
+sign_flip_int,0.2,FLTrust-style,11000,0.8096153846153846
+sign_flip_int,0.2,FLTrust-style,11001,0.8
+sign_flip_int,0.2,FLTrust-style,11002,0.8134615384615385
+sign_flip_int,0.2,FLTrust-style,11003,0.7942307692307692
+sign_flip_int,0.2,FLTrust-style,11004,0.7980769230769231
+sign_flip_int,0.2,FLTrust-style,11005,0.7865384615384615
+sign_flip_int,0.2,FLTrust-style,11006,0.7826923076923077
+sign_flip_int,0.2,FLTrust-style,11007,0.8076923076923077
+adaptive90,0.3,Full TAFA,11000,0.8115384615384615
+adaptive90,0.3,Full TAFA,11001,0.8057692307692308
+adaptive90,0.3,Full TAFA,11002,0.775
+adaptive90,0.3,Full TAFA,11003,0.7711538461538462
+adaptive90,0.3,Full TAFA,11004,0.7692307692307693
+adaptive90,0.3,Full TAFA,11005,0.7557692307692307
+adaptive90,0.3,Full TAFA,11006,0.7673076923076924
+adaptive90,0.3,Full TAFA,11007,0.7634615384615384
+adaptive90,0.3,No clipping,11000,0.8153846153846154
+adaptive90,0.3,No clipping,11001,0.8057692307692308
+adaptive90,0.3,No clipping,11002,0.7865384615384615
+adaptive90,0.3,No clipping,11003,0.7711538461538462
+adaptive90,0.3,No clipping,11004,0.7423076923076923
+adaptive90,0.3,No clipping,11005,0.7538461538461538
+adaptive90,0.3,No clipping,11006,0.7442307692307693
+adaptive90,0.3,No clipping,11007,0.7865384615384615
+adaptive90,0.3,Clipping only,11000,0.8211538461538461
+adaptive90,0.3,Clipping only,11001,0.8038461538461539
+adaptive90,0.3,Clipping only,11002,0.7576923076923077
+adaptive90,0.3,Clipping only,11003,0.7730769230769231
+adaptive90,0.3,Clipping only,11004,0.7653846153846153
+adaptive90,0.3,Clipping only,11005,0.7557692307692307
+adaptive90,0.3,Clipping only,11006,0.7634615384615384
+adaptive90,0.3,Clipping only,11007,0.7903846153846154
+adaptive90,0.3,Cosine + clip,11000,0.8038461538461539
+adaptive90,0.3,Cosine + clip,11001,0.7961538461538461
+adaptive90,0.3,Cosine + clip,11002,0.7653846153846153
+adaptive90,0.3,Cosine + clip,11003,0.7634615384615384
+adaptive90,0.3,Cosine + clip,11004,0.7634615384615384
+adaptive90,0.3,Cosine + clip,11005,0.7519230769230769
+adaptive90,0.3,Cosine + clip,11006,0.7692307692307693
+adaptive90,0.3,Cosine + clip,11007,0.8076923076923077
+adaptive90,0.3,Distance + clip,11000,0.8134615384615385
+adaptive90,0.3,Distance + clip,11001,0.7923076923076923
+adaptive90,0.3,Distance + clip,11002,0.7788461538461539
+adaptive90,0.3,Distance + clip,11003,0.7730769230769231
+adaptive90,0.3,Distance + clip,11004,0.7653846153846153
+adaptive90,0.3,Distance + clip,11005,0.75
+adaptive90,0.3,Distance + clip,11006,0.7538461538461538
+adaptive90,0.3,Distance + clip,11007,0.7826923076923077
+adaptive90,0.3,History + clip,11000,0.8
+adaptive90,0.3,History + clip,11001,0.7961538461538461
+adaptive90,0.3,History + clip,11002,0.7692307692307693
+adaptive90,0.3,History + clip,11003,0.7884615384615384
+adaptive90,0.3,History + clip,11004,0.7519230769230769
+adaptive90,0.3,History + clip,11005,0.7519230769230769
+adaptive90,0.3,History + clip,11006,0.7673076923076924
+adaptive90,0.3,History + clip,11007,0.7846153846153846
+adaptive90,0.3,FLTrust-style,11000,0.8173076923076923
+adaptive90,0.3,FLTrust-style,11001,0.7788461538461539
+adaptive90,0.3,FLTrust-style,11002,0.7769230769230769
+adaptive90,0.3,FLTrust-style,11003,0.7788461538461539
+adaptive90,0.3,FLTrust-style,11004,0.7807692307692308
+adaptive90,0.3,FLTrust-style,11005,0.7384615384615385
+adaptive90,0.3,FLTrust-style,11006,0.775
+adaptive90,0.3,FLTrust-style,11007,0.8038461538461539
+alie,0.3,Full TAFA,11000,0.8403846153846154
+alie,0.3,Full TAFA,11001,0.7923076923076923
+alie,0.3,Full TAFA,11002,0.7961538461538461
+alie,0.3,Full TAFA,11003,0.7884615384615384
+alie,0.3,Full TAFA,11004,0.7865384615384615
+alie,0.3,Full TAFA,11005,0.7788461538461539
+alie,0.3,Full TAFA,11006,0.8038461538461539
+alie,0.3,Full TAFA,11007,0.8096153846153846
+alie,0.3,No clipping,11000,0.8403846153846154
+alie,0.3,No clipping,11001,0.7923076923076923
+alie,0.3,No clipping,11002,0.7961538461538461
+alie,0.3,No clipping,11003,0.7884615384615384
+alie,0.3,No clipping,11004,0.7865384615384615
+alie,0.3,No clipping,11005,0.7788461538461539
+alie,0.3,No clipping,11006,0.8038461538461539
+alie,0.3,No clipping,11007,0.8096153846153846
+alie,0.3,Clipping only,11000,0.8384615384615385
+alie,0.3,Clipping only,11001,0.8115384615384615
+alie,0.3,Clipping only,11002,0.8
+alie,0.3,Clipping only,11003,0.7846153846153846
+alie,0.3,Clipping only,11004,0.7769230769230769
+alie,0.3,Clipping only,11005,0.7576923076923077
+alie,0.3,Clipping only,11006,0.801923076923077
+alie,0.3,Clipping only,11007,0.8038461538461539
+alie,0.3,Cosine + clip,11000,0.8346153846153846
+alie,0.3,Cosine + clip,11001,0.8192307692307692
+alie,0.3,Cosine + clip,11002,0.8038461538461539
+alie,0.3,Cosine + clip,11003,0.7807692307692308
+alie,0.3,Cosine + clip,11004,0.7826923076923077
+alie,0.3,Cosine + clip,11005,0.7576923076923077
+alie,0.3,Cosine + clip,11006,0.7942307692307692
+alie,0.3,Cosine + clip,11007,0.8057692307692308
+alie,0.3,Distance + clip,11000,0.8384615384615385
+alie,0.3,Distance + clip,11001,0.8
+alie,0.3,Distance + clip,11002,0.7961538461538461
+alie,0.3,Distance + clip,11003,0.7846153846153846
+alie,0.3,Distance + clip,11004,0.7769230769230769
+alie,0.3,Distance + clip,11005,0.7634615384615384
+alie,0.3,Distance + clip,11006,0.7942307692307692
+alie,0.3,Distance + clip,11007,0.7961538461538461
+alie,0.3,History + clip,11000,0.8423076923076923
+alie,0.3,History + clip,11001,0.7903846153846154
+alie,0.3,History + clip,11002,0.7961538461538461
+alie,0.3,History + clip,11003,0.7903846153846154
+alie,0.3,History + clip,11004,0.7788461538461539
+alie,0.3,History + clip,11005,0.7769230769230769
+alie,0.3,History + clip,11006,0.7942307692307692
+alie,0.3,History + clip,11007,0.7980769230769231
+alie,0.3,FLTrust-style,11000,0.8096153846153846
+alie,0.3,FLTrust-style,11001,0.8076923076923077
+alie,0.3,FLTrust-style,11002,0.7576923076923077
+alie,0.3,FLTrust-style,11003,0.7365384615384616
+alie,0.3,FLTrust-style,11004,0.7346153846153847
+alie,0.3,FLTrust-style,11005,0.7903846153846154
+alie,0.3,FLTrust-style,11006,0.8134615384615385
+alie,0.3,FLTrust-style,11007,0.8038461538461539
